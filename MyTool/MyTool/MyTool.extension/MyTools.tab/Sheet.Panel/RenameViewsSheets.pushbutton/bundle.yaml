@@ -1,0 +1,5 @@
+title: Rename Views / Sheets
+tooltip:  Rename selected views or sheets with a base name.
+    If the name already exists, an index will be appended.
+author: Lee
+
